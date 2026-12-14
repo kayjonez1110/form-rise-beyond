@@ -1,1 +1,17 @@
-{"name":"FORM: Rise Beyond","short_name":"FORM","start_url":"./","display":"standalone","background_color":"#090b10","theme_color":"#090b10","description":"Train your body. Strengthen your mind. Evolve your hero.","icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "FORM: Rise Beyond",
+  "short_name": "FORM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090912",
+  "theme_color": "#090912",
+  "description": "Train your body. Strengthen your mind. Recover your energy.",
+  "icons": [
+    {
+      "src": "assets/form-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

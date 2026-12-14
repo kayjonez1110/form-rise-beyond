@@ -1,24 +1,20 @@
-FORM: RISE BEYOND - FREE HOMESCREEN APP SETUP
+FORM: RISE BEYOND
+=================
 
-WHAT THIS PACKAGE DOES
-- Makes the existing FORM prototype installable as a Home Screen web app.
-- Adds a FORM app icon, install metadata and basic offline caching.
-- Keeps existing workout, wellness and progress data in this browser's local storage.
+This folder contains the complete first PWA release.
 
-PUBLISH FOR FREE WITH GITHUB PAGES
-1. On a computer or iPhone, create/sign in to a free account at https://github.com/
-2. Create a NEW PUBLIC repository named: form-rise-beyond
-3. Choose Add file > Upload files.
-4. Extract this ZIP first. Upload the CONTENTS of the FORM-PWA folder (index.html, manifest.webmanifest, service-worker.js, icon-192.png, icon-512.png), not the enclosing folder.
-5. Commit the files to the main branch.
-6. Open the repository Settings > Pages.
-7. Under Build and deployment, choose Deploy from a branch.
-8. Select Branch: main and Folder: /(root), then Save.
-9. Wait a minute or two. GitHub will show your site address, usually https://YOUR-USERNAME.github.io/form-rise-beyond/
-10. Open that address in Safari on your iPhone. Tap Share > Add to Home Screen. If offered, turn on Open as Web App, then tap Add.
+FILES
+- index.html: app interface and features
+- manifest.webmanifest: installable web app settings
+- service-worker.js: offline cache
+- assets/: original local SVG artwork and app icon
+
+GITHUB PAGES
+Upload the CONTENTS of this folder to the ROOT of the existing repository.
+The repository root should show index.html, manifest.webmanifest, service-worker.js,
+README.txt, and an assets folder containing form-icon.svg and hero.svg.
 
 IMPORTANT
-- Keep the repository public for free GitHub Pages hosting.
-- The app data is stored locally on this device/browser. It is not backed up or synced to another device. Clearing Safari website data can erase it, so keep that in mind.
-- Offline access becomes available after the first successful online visit and cache setup.
-- This is a personal prototype, not yet a secure multi-user service or an App Store app.
+This prototype stores progress in the browser's local storage on this device.
+Clearing Safari website data can erase locally stored progress.
+Apple Health integration is not included; steps are entered manually.
