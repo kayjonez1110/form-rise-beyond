@@ -1,16 +1,1 @@
-{
-  "id": "./",
-  "name": "FORM: Rise Beyond",
-  "short_name": "FORM",
-  "description": "Train. Level. Evolve. Your personal fitness and wellness companion.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#090a0d",
-  "theme_color": "#090a0d",
-  "orientation": "portrait",
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
-  ]
-}
+{"name":"FORM: Rise Beyond","short_name":"FORM","start_url":"./","display":"standalone","background_color":"#090b10","theme_color":"#090b10","description":"Train your body. Strengthen your mind. Evolve your hero.","icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}]}
